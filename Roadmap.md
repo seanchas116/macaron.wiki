@@ -33,6 +33,10 @@
 
 TODO
 
+# Output
+
+- [ ] Source map
+
 # Tools
 
 - [ ] `d.ts` support
